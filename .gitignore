@@ -1,0 +1,13 @@
+# Build outputs
+*.bit
+*.svf
+*.json
+*.config
+
+# f32c source (cloned separately)
+f32c/
+
+# Editor files
+*.swp
+*~
+.vscode/
